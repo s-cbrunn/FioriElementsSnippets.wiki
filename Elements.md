@@ -1,5 +1,6 @@
 # Hello World!
 ## Test
 
-`var s = "bla";`
-`alert(s);`
+´´´ javascritp
+var s = 'Hello';
+´´´

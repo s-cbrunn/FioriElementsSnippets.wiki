@@ -1,6 +1,6 @@
 # Hello World!
 ## Test
 
-´´´ javascritp
+´´´javascript
 var s = 'Hello';
 ´´´

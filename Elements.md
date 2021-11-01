@@ -1,1 +1,5 @@
-Welcome to the FioriElementsSnippets wiki!
+# Hello World!
+## Test
+
+`var s = "bla";`
+`alert(s);`

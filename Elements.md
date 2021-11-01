@@ -1,6 +1,5 @@
 # Hello World!
 ## Test
 
-´´´javascript
-var s = 'Hello';
-´´´
+
+`var s = 'Hello';`
